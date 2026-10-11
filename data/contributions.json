@@ -1,23 +1,23 @@
 {
   "user": "sheshakanthra",
-  "generated_at": "2026-10-10T09:53:19Z",
+  "generated_at": "2026-10-11T10:02:58Z",
   "range": {
-    "from": "2025-10-05",
-    "to": "2026-10-10",
+    "from": "2025-10-12",
+    "to": "2026-10-11",
     "weeks": 53
   },
   "stats": {
-    "total": 575,
-    "current_streak": 52,
-    "longest_streak": 52,
-    "longest_streak_end": "2026-10-09",
+    "total": 583,
+    "current_streak": 54,
+    "longest_streak": 54,
+    "longest_streak_end": "2026-10-11",
     "best_day": {
       "date": "2026-09-05",
       "count": 55
     },
-    "active_days": 129,
-    "days_tracked": 371,
-    "average_per_day": 1.55,
+    "active_days": 131,
+    "days_tracked": 365,
+    "average_per_day": 1.6,
     "monthly": {
       "2025-10": 16,
       "2025-11": 37,
@@ -31,45 +31,10 @@
       "2026-07": 119,
       "2026-08": 124,
       "2026-09": 180,
-      "2026-10": 9
+      "2026-10": 17
     }
   },
   "days": [
-    {
-      "date": "2025-10-05",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-06",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-08",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-09",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-10-11",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-10-12",
       "level": 0,
@@ -1887,8 +1852,13 @@
     },
     {
       "date": "2026-10-10",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-10-11",
+      "level": 1,
+      "count": 6
     }
   ]
 }
